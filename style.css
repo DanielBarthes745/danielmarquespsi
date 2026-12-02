@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mindfulness | Daniel Marques Psicólogo</title>
+  <meta name="description" content="Estar presente — a prática que transforma a relação com a dor e com a vida">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Georgia', serif;
+      background-color: #faf8f5;
+      color: #2c2c2c;
+      line-height: 1.8;
+      padding: 2rem 1.5rem;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    header { margin-bottom: 2rem; }
+    header a {
+      color: #8b7355;
+      text-decoration: none;
+      font-size: 1.1rem;
+      display: inline-block;
+      margin-bottom: 1.5rem;
+    }
+    header a:hover { text-decoration: underline; }
+    .volume-tag {
+      font-size: 0.9rem;
+      color: #8b7355;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      margin-bottom: 1rem;
+    }
+    h1 {
+      font-size: 2.5rem;
+      color: #2c2c2c;
+      margin-bottom: 1rem;
+      font-weight: 400;
+    }
+    .subtitulo {
+      font-size: 1.3rem;
+      color: #6b5d4f;
+      font-style: italic;
+      margin-bottom: 1.5rem;
+      line-height: 1.6;
+    }
+    .autor {
+      font-size: 1rem;
+      color: #8b7355;
+      margin-bottom: 2rem;
+    }
+    .superacao {
+      background-color: #f5f0e8;
+      border-left: 4px solid #8b7355;
+      padding: 1.5rem;
+      margin: 2rem 0;
+    }
+    .frase-inicial {
+      font-size: 1.2rem;
+      font-style: italic;
+      color: #4a4a4a;
+      margin-bottom: 1rem;
+    }
+    .frase-final {
+      font-size: 1.1rem;
+      font-weight: bold;
+      color: #2c2c2c;
+    }
+    .tempo { margin: 2rem 0; }
+    .tempo-numero {
+      font-size: 0.9rem;
+      color: #8b7355;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      margin-bottom: 0.5rem;
+    }
+    h2 {
+      font-size: 1.5rem;
+      color: #2c2c2c;
+      margin-bottom: 1rem;
+      font-weight: 400;
+    }
+    p { margin-bottom: 1rem; font-size: 1.05rem; }
+    .praticas {
+      background-color: #f5f0e8;
+      padding: 1.5rem;
+      margin: 2rem 0;
+      border-radius: 4px;
+    }
+    .praticas h3 {
+      font-size: 1.2rem;
+      color: #2c2c2c;
+      margin-bottom: 1rem;
+    }
+    .praticas ol { padding-left: 1.5rem; }
+    .praticas li { margin-bottom: 0.5rem; font-size: 1.05rem; }
+    .frase-destaque {
+      background-color: #f5f0e8;
+      border-left: 4px solid #8b7355;
+      padding: 1.5rem;
+      margin: 2rem 0;
+      font-size: 1.1rem;
+    }
+    .frase-destaque strong {
+      display: block;
+      margin-top: 1rem;
+      color: #2c2c2c;
+    }
+    footer {
+      margin-top: 3rem;
+      padding-top: 2rem;
+      border-top: 1px solid #d4c5b5;
+      font-size: 0.9rem;
+      color: #6b5d4f;
+    }
+    footer a { color: #8b7355; text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+    footer p { margin-bottom: 0.5rem; }
+    @media (max-width: 600px) {
+      body { padding: 1.5rem 1rem; }
+      h1 { font-size: 2rem; }
+      .subtitulo { font-size: 1.1rem; }
+    }
+  </style>
+</head>
+<body>
+  <article>
+    <header>
+      <a href="index.html">← Voltar aos textos</a>
+      <p class="volume-tag">Texto avulso · Prática de atenção plena</p>
+      <h1>Mindfulness</h1>
+      <p class="subtitulo">Estar presente — a prática que transforma a relação com a dor e com a vida.</p>
+      <p class="autor">Daniel Marques · Psicólogo · CRP 06/239569</p>
+    </header>
+
+    <div class="superacao">
+      <p class="frase-inicial">O momento presente é o único lugar onde a vida acontece.</p>
+      <p class="frase-final">Mindfulness não é esvaziar a mente. É aprender a estar com ela, sem se perder.</p>
+    </div>
+
+    <p class="volume-tag">Texto avulso · Prática de atenção plena · Estar presente — a prática que transforma a relação com a dor e com a vida</p>
+
+    <section class="tempo">
+      <p class="tempo-numero">1 · Constatação</p>
+      <h2>A mente que vive no passado ou no futuro — e raramente no agora.</h2>
+      <p>A maior parte do sofrimento humano nasce de ruminações sobre o que já passou ou de ansiedades sobre o que ainda não chegou. É aqui que o texto começa: nomeando o que dói, sem julgamento e sem rótulo. Nomear já é cuidado. Quando a dor tem nome, ela deixa de ser um monstro sem rosto e passa a ser algo que pode ser olhado, compreendido e atravessado.</p>
+    </section>
+
+    <section class="tempo">
+      <p class="tempo-numero">2 · Reflexão</p>
+      <h2>Por trás desse sofrimento há uma pessoa tentando viver.</h2>
+      <p>Há história, há contexto, há corpo, há vínculos, há mundo. Nenhum sofrimento nasce só dentro da alma. Ele mora também na rua, no salário, na casa, na solidão, na falta de escuta. Olhar só para dentro é pouco. Olhar só para fora também é pouco.</p>
+    </section>
+
+    <section class="tempo">
+      <p class="tempo-numero">3 · Interpretação de mundo — Cinco vozes, um cuidado</p>
+      <h2>O mundo é também lugar de forças, de vínculos, de sentido e de possibilidade.</h2>
+      <p>Mindfulness, ou atenção plena, é a prática de estar presente no momento atual — com curiosidade, sem julgamento. Originária das tradições contemplativas orientais, foi incorporada à psicologia contemporânea por Jon Kabat-Zinn, que desenvolveu o programa MBSR (Redução de Estresse Baseada em Mindfulness). A Terapia Cognitivo-Comportamental integrou o mindfulness em sua terceira onda, criando abordagens como a MBCT (Terapia Cognitiva Baseada em Mindfulness), especialmente eficaz na prevenção de recaídas depressivas.</p>
+      <p>A ACT usa o mindfulness como pilar central: observar pensamentos e emoções sem se fundir a eles, como nuvens passando no céu. A DBT ensina habilidades de atenção plena como base para todas as outras habilidades — porque sem estar presente, não há como regular emoções, tolerar sofrimento ou se relacionar com eficácia. A Psicologia Sistêmica lembra que, muitas vezes, a mente agitada é resposta a um sistema familiar caótico, onde estar presente era perigoso. A Psicologia Positiva mostra que a atenção plena amplia a capacidade de notar o bom, de saborear momentos positivos e de cultivar gratidão.</p>
+    </section>
+
+    <div class="praticas">
+      <h3>Práticas de mindfulness</h3>
+      <ol>
+        <li>Respiração consciente: 5 minutos focando apenas na entrada e saída do ar.</li>
+        <li>Observação dos 5 sentidos: nomeie 5 coisas que você vê, 4 que ouve, 3 que toca, 2 que cheira, 1 que degusta.</li>
+        <li>Body scan: percorra o corpo com a atenção, da cabeça aos pés, sem tentar mudar nada.</li>
+        <li>Mindfulness no cotidiano: coma, caminhe ou lave louça com atenção total ao que está fazendo.</li>
+        <li>Observação de pensamentos: imagine seus pensamentos como nuvens passando — você é o céu, não as nuvens.</li>
+      </ol>
+    </div>
+
+    <p class="frase-destaque">
+      Mindfulness não é esvaziar a mente. É aprender a estar com ela, sem se perder.
+      <strong>Você não precisa atravessar isso sozinho.</strong>
+    </p>
+
+    <footer>
+      <p>Conteúdo educativo e reflexivo. Não substitui avaliação, diagnóstico ou tratamento individualizados.</p>
+      <p>Em caso de crise, procure ajuda imediata: <a href="tel:188">CVV 188</a> (24 h, gratuito) ou o serviço de emergência da sua cidade.</p>
+      <p>© 2026 Daniel Marques · Psicólogo · CRP 06/239569</p>
+    </footer>
+  </article>
+</body>
+</html>
